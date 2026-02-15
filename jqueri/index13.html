@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" href="style13.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="main13.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="container">
+    <h1>pasword check</h1>
+    <form>
+    <ul>
+            <li>
+                    <label>login</label>
+                    <input type="text" id="username" name="username" >
+            </li>
+            <li>
+                    <label>password</label>
+                    <input type="password" id="pswd" name="pswd"  >
+                        <p class="mistake" id="letter" >Password has no latters</p>
+                        <p class="mistake" id="Uleter" >Password has no critical latters </p>
+                        <p class="mistake" id="digit" >Password has no digit </p>
+                       <p class="mistake" id="lenght" >Password less than 8 characters</p>
+
+            </li>
+            <li id="for_button" >
+                <input type="submit" id="sumbit" value="sumbit" >
+            </li>
+    </ul> 
+    </form>
+    <div id="pswd_info">
+        <h4>the password must match the criterias</h4>
+        <ul>
+            <li id="letter">at least<strong>one letter</strong></li>
+            <li id="capital">at least <strong>one capitas letter</strong> </li>
+            <li id="number">at least <strong> one digit </strong> </li>
+            <li id="lenght">at least <strong> 8 charaters   </strong> </li>
+        </ul>
+    </div>
+</div>
+
+
+    
+</body>
+</html>
